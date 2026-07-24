@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediCitas</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div id="toast"></div>
+<div id="page-app" class="app">
+  <nav class="sidebar">
+    <div class="logo">
+      <div class="logo-icon">🏥</div>
+      <div><div class="logo-text">MediCitas</div><div class="logo-sub">Sistema Médico</div></div>
+    </div>
+    <div class="nav-label">Principal</div>
+    <div class="nav-item active"><span class="ni">📊</span> Panel Principal</div>
+    <div class="nav-item"><span class="ni">📅</span> Agendar Cita</div>
+    <div class="nav-item"><span class="ni">📋</span> Mis Citas</div>
+    <div class="nav-item"><span class="ni">💊</span> Medicinas</div>
+    <div class="nav-label">Gestión</div>
+    <div class="nav-item"><span class="ni">👥</span> Pacientes</div>
+    <div class="nav-item"><span class="ni">🩺</span> Médicos</div>
+    <div class="nav-label">Sistema</div>
+    <div class="nav-item"><span class="ni">🔑</span> Usuarios</div>
+  </nav>
+  <div class="main">
+    <div class="topbar">
+      <div>
+        <div class="topbar-title">Bienvenido a MediCitas</div>
+        <div class="topbar-sub">Sistema de Gestión Médica</div>
+      </div>
+    </div>
+    <div class="content">
+      <div class="card">
+        <div class="card-hd"><div class="card-title">Sistema de Gestión Médica</div></div>
+        <div class="card-bd">
+          <p style="font-size:14px;color:var(--text);line-height:1.6;">
+            MediCitas es una plataforma completa de gestión médica que permite:
+          </p>
+          <ul style="margin-top:12px;padding-left:20px;">
+            <li style="margin-bottom:8px;">📅 Agendar citas médicas de forma rápida</li>
+            <li style="margin-bottom:8px;">👨‍⚕️ Gestionar médicos y especialidades</li>
+            <li style="margin-bottom:8px;">👥 Mantener registro de pacientes</li>
+            <li style="margin-bottom:8px;">💊 Administrar recetas y medicamentos</li>
+            <li style="margin-bottom:8px;">📊 Visualizar reportes en tiempo real</li>
+          </ul>
+          <p style="font-size:12px;color:var(--muted);margin-top:16px;">✅ Todos los datos se almacenan localmente en tu navegador.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="datos.js"></script>
+<script src="utilidades.js"></script>
+<script src="navegacion.js"></script>
+<script src="autenticacion.js"></script>
+<script src="panel.js"></script>
+<script src="calendario.js"></script>
+<script src="agendar.js"></script>
+<script src="citas.js"></script>
+<script src="medicinas.js"></script>
+<script src="pacientes.js"></script>
+<script src="medicos.js"></script>
+<script src="usuarios.js"></script>
+<script src="perfil.js"></script>
+<script>boot();</script>
+</body>
+</html>
